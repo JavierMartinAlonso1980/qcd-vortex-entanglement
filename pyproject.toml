@@ -45,7 +45,7 @@ dependencies = [
 
 [project.optional-dependencies]
 belle2 = [
-    "uproot>=5.0.0",
+    "uproot>=5.7.3",
     "awkward>=2.0.0",
     "particle>=0.23.0",
     "iminuit>=2.24.0",
@@ -70,7 +70,7 @@ docs = [
     "nbsphinx>=0.9.3",
 ]
 all = [
-    "uproot>=5.0.0",
+    "uproot>=5.7.3",
     "awkward>=2.0.0",
     "particle>=0.23.0",
     "qiskit>=1.0.0",
