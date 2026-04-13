@@ -46,7 +46,7 @@ dependencies = [
 [project.optional-dependencies]
 belle2 = [
     "uproot>=5.0.0",
-    "awkward>=2.0.0",
+    "awkward>=2.9.0",
     "particle>=0.23.0",
     "iminuit>=2.24.0",
 ]
@@ -71,7 +71,7 @@ docs = [
 ]
 all = [
     "uproot>=5.0.0",
-    "awkward>=2.0.0",
+    "awkward>=2.9.0",
     "particle>=0.23.0",
     "qiskit>=1.0.0",
     "qiskit-ibm-runtime>=0.19.0",
