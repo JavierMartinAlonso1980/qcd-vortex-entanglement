@@ -53,7 +53,7 @@ belle2 = [
 quantum = [
     "qiskit>=1.0.0",
     "qiskit-ibm-runtime>=0.19.0",
-    "qiskit-aer>=0.13.0",
+    "qiskit-aer>=0.17.2",
 ]
 dev = [
     "pytest>=7.4.0",
